@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=10d5bfa3-33b3-4b5e-882e-34d655f0c639
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finir l'année en paix — Pack Cœur libre, Budget clair</title>
+<meta name="description" content="2 livres, 1 tableur et 1 cahier pour finir l'année en paix et commencer la nouvelle en prospérité : un budget qui marche, des fêtes sans dettes et un cœur libéré. 7 000 FCFA.">
+<meta property="og:title" content="Finir l'année en paix — 7 000 FCFA">
+<meta property="og:description" content="Un budget qui marche, des fêtes sans dettes et un cœur libéré. 4 ressources à télécharger et garder.">
+<!-- Aperçu du lien (WhatsApp, Facebook…) : image hébergée sur ton R2. Si tu changes d'adresse (nom de domaine), mets-la dans og:url -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://on-continue.netlify.app/">
+<meta property="og:image" content="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pack Finir l'année en paix : 2 livres, 1 tableur et 1 cahier, 7 000 FCFA">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/apercu-partage.jpg">
+<link rel="artifact-thumbnail" href="images/apercu-partage.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- ============ RÉGLAGES DU TUNNEL (à remplir) ============ -->
+<script>
+  // 1. Ton lien de paiement Chariow (tous les boutons de la page l'utilisent)
+  window.CHARIOW_URL = "CHARIOW_LINK_HERE";
+  // 2. L'identifiant de ton pixel Meta (laisse vide pour désactiver)
+  window.META_PIXEL_ID = "";
+  // 3. Fin de l'offre au prix de 7 000 FCFA (heure de Cotonou / Lagos)
+  window.OFFER_END = "2026-12-24T23:59:00+01:00";
+  // 4. Prix (pour le pixel)
+  window.PRICE = 7000;
+  // 5. Couvertures des 2 livres : chemin ou lien de l'image (format portrait 2:3, ex. 800x1200)
+  window.COVER_LIVRE_1 = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/WhatsApp%20Image%202026-11-27%20PM.jpeg";
+  window.COVER_LIVRE_2 = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/WhatsApp%20Image%202026-11-27%20at%204.00.14%20PM.jpeg";
+  //    Couvertures de secours (dans le dossier images/), utilisées si un lien ci-dessus ne répond pas
+  window.COVER_SECOURS = { 1:"images/couverture-livre-1.webp", 2:"images/couverture-livre-2.webp", cahier:"images/couverture-cahier.webp" };
+  window.COVER_CAHIER = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/couverture-cahier.webp";
+  // 5b. Extraits gratuits : nombre de pages dans extraits/livre1/ et extraits/livre2/ (01.webp, 02.webp…)
+  window.EXTRAITS = {
+    1: { titre: "Les secrets d'une vie financière équilibrée, paisible et prospère", pages: 13, lien: "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/" },
+    2: { titre: "Fêter avec sagesse : allier finances et foi pour finir l'année en paix", pages: 10, lien: "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/1/" }
+  };
+  // 6. Photo de Voltère AMOUSSOU (format carré ou portrait)
+  window.PHOTO_AUTEUR = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/WhatsApp%20Image%202026-11-27%20at%204.05.48%20PM.jpeg";
+  window.PHOTO_AUTEUR_SECOURS = "images/voltere-amoussou.webp";
+  // 7. Valeur de chaque élément dans le récapitulatif (ex. "5 000 FCFA"). Laisse vide pour afficher « Inclus ».
+  window.VALEURS = { livre1:"", livre2:"", tableur:"", cahier:"", bonus1:"", bonus2:"" };
+  //    Valeur totale affichée barrée au-dessus du prix (ex. "25 000 FCFA"). Laisse vide pour la masquer.
+  window.VALEUR_TOTALE = "";
+</script>
+
+<!-- Pixel Meta : PageView + ViewContent, InitiateCheckout au clic sur un bouton -->
+<script>
+  if (window.META_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.META_PIXEL_ID);
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {content_name: 'Pack Coeur libre Budget clair', value: window.PRICE, currency: 'XOF'});
+  }
+</script>
+
+<style>
+:root{
+  --dark:#1e2227; --dark2:#262b31; --orange:#F26B21; --orange2:#ff8a3d; --orange-soft:#fff1e8;
+  --light:#f3f4f6; --white:#fff; --ink:#1b1d21; --text:#4a4f57; --muted:#8a9099; --line:#e6e8eb;
+  --shadow:0 8px 28px rgba(20,24,30,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--text);background:var(--light);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.narrow{max-width:780px;margin:0 auto}
+section{padding:72px 0}
+h1,h2,h3{color:var(--ink);font-weight:800;line-height:1.18;letter-spacing:-.01em}
+h1{font-size:clamp(26px,4.4vw,42px);text-wrap:balance}
+h2{font-size:clamp(24px,3.6vw,36px);text-align:center;max-width:26ch;margin:0 auto;text-wrap:balance}
+h3{font-size:19px;font-weight:700}
+.or{color:var(--orange)}
+.u{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.sub{text-align:center;color:var(--muted);margin:12px auto 0;max-width:620px}
+
+/* Boutons CTA orange à 2 lignes */
+.cta{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--orange2),var(--orange));color:#fff;border-radius:8px;padding:16px 30px;font-weight:800;font-size:18px;line-height:1.25;text-align:center;box-shadow:0 8px 0 #c4520f,0 14px 30px rgba(242,107,33,.35);transition:transform .15s,box-shadow .15s;max-width:100%}
+.cta small{font-weight:500;font-size:12.5px;opacity:.92;margin-top:4px}
+.cta:hover{transform:translateY(2px);box-shadow:0 6px 0 #c4520f,0 10px 22px rgba(242,107,33,.35)}
+.cta:active{transform:translateY(6px);box-shadow:0 2px 0 #c4520f}
+.cta-row{text-align:center;margin-top:44px}
+.cta-full{width:100%}
+
+/* Bandeau du haut */
+.topbar{background:var(--orange);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:9px 14px;letter-spacing:.02em}
+.topbar b{font-weight:800}
+
+/* HERO sombre */
+.hero{background:radial-gradient(ellipse at 50% -10%,#343a43,var(--dark) 60%);color:#fff;padding:46px 0 70px;text-align:center}
+.pill{display:inline-block;background:rgba(242,107,33,.14);color:var(--orange2);border:1px solid rgba(242,107,33,.45);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{color:#fff;max-width:900px;margin:0 auto}
+.hero .lede{color:#c9cdd3;max-width:640px;margin:18px auto 0;font-size:17px}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;margin-top:40px;text-align:left;align-items:stretch}
+.showcase{background:linear-gradient(160deg,#2f353d,#22262c);border:1px solid #3a4049;border-radius:12px;padding:34px 24px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.showcase .ribbon{position:absolute;top:0;left:0;right:0;background:var(--orange);color:#fff;font-size:12.5px;font-weight:700;text-align:center;padding:7px}
+.covers{display:flex;gap:22px;justify-content:center;margin-top:22px;perspective:900px}
+.covers{align-items:flex-end}
+.covers .cover{width:132px}
+.covers .cover:nth-child(1){transform:rotateY(14deg) rotate(-4deg)}
+.covers .cover:nth-child(2){width:150px;z-index:2}
+.covers .cover:nth-child(3){transform:rotateY(-14deg) rotate(4deg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
+.chips span{background:#353b44;color:#e5e7ea;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:6px}
+.chips span::before{content:"+ ";color:var(--orange2)}
+.join{background:#fff;color:var(--ink);border-radius:12px;padding:28px 24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.join h3{font-size:20px;line-height:1.3;text-wrap:balance}
+.join .p{margin:14px 0 2px;font-size:44px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1}
+.join .p small{font-size:16px;font-weight:700;color:var(--muted)}
+.join .when{font-size:13.5px;color:var(--muted);margin:8px 0 14px}
+.join .note{font-size:12px;color:var(--muted);margin-top:14px}
+
+/* Compte à rebours */
+.cd{display:flex;gap:8px;justify-content:center;margin:6px 0 20px}
+.cd div{background:var(--ink);color:#fff;border-radius:6px;min-width:56px;padding:8px 6px 6px}
+.cd b{display:block;font-size:24px;font-weight:800;line-height:1}
+.cd small{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#aab0b8}
+.cd.light div{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+.cd.light small{color:var(--muted)}
+
+/* Moyens de paiement */
+.pay{margin-top:16px;text-align:center}
+.pay .lbl{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:8px}
+.pay img{display:block;width:100%;max-width:380px;height:auto;margin:0 auto}
+.final .pay{margin-top:26px}.final .pay .lbl{color:#aab0b8}.final .pay img{max-width:460px}
+.pay .pay-crop{max-width:380px;margin:0 auto;aspect-ratio:2100/200;overflow:hidden}
+.final .pay .pay-crop{max-width:460px}
+.pay .pay-crop img{width:103.4286%;max-width:none;margin:-11.8095% 0 0 -2.1429%}
+.pay .pay-crop img.local{width:100%;margin:0}
+
+/* Pour qui */
+.who{background:#fff}
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.who-card{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 16px;box-shadow:var(--shadow);font-size:14.5px;color:var(--ink);font-weight:500;line-height:1.45}
+.who-card i{flex:none;width:22px;height:22px;border-radius:5px;background:var(--orange);display:grid;place-items:center;margin-top:1px}
+.who-card i::after{content:"";width:9px;height:5px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+
+/* Comment ça marche */
+.how{background:var(--light)}
+.steps{display:flex;flex-direction:column;gap:14px;align-items:center;margin-top:36px}
+.step{display:inline-flex;align-items:center;gap:12px;background:var(--orange);color:#fff;font-weight:700;font-size:17px;padding:13px 26px;border-radius:6px;min-width:min(100%,440px);box-shadow:0 6px 18px rgba(242,107,33,.3)}
+.step .ic{flex:none;width:30px;height:30px;border-radius:5px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:15px}
+.step b{font-weight:800}
+
+/* Les 4 ressources (style modules) */
+.mods{background:#fff}
+.mod{display:grid;grid-template-columns:1fr 190px;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 28px;box-shadow:var(--shadow);margin-top:22px}
+.mod:nth-child(even){grid-template-columns:190px 1fr}
+.mod:nth-child(even) .art{order:-1}
+.mod .tag{display:inline-block;font-size:12px;font-weight:800;color:var(--orange);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.mod h3{font-size:21px;line-height:1.3}
+.mod .meta{font-size:13px;color:var(--muted);margin:4px 0 12px}
+.mod ul{list-style:none}
+.mod li{position:relative;padding:4px 0 4px 22px;font-size:14.5px}
+.mod li::before{content:"";position:absolute;left:2px;top:12px;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+.art{display:flex;justify-content:center}
+.art .cover{width:140px}
+.art .ico{width:170px;height:170px;border-radius:50%;background:var(--orange-soft);display:grid;place-items:center}
+.art svg{width:96px;height:96px}
+.mods-groups{margin-top:16px}
+
+.mod.wide{grid-template-columns:1fr}
+.mod.wide .art{order:0}
+.art.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 18px 40px -14px rgba(20,24,30,.35)}
+
+/* Couvertures */
+.cover{position:relative;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;overflow:hidden;background:#eee;box-shadow:0 18px 36px -10px rgba(0,0,0,.45),inset 4px 0 0 rgba(255,255,255,.08)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.3) 0,rgba(255,255,255,.1) 3%,transparent 8%);pointer-events:none}
+.cover.photo{border-radius:10px}
+.cover.photo img{object-position:50% 50%}
+.cover.photo::after{display:none}
+.cover.empty{border:2px dashed var(--orange);background:repeating-linear-gradient(135deg,#fff7f1 0 12px,#ffeee2 12px 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;gap:4px;color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;line-height:1.3;box-shadow:none}
+.cover.empty::after{display:none}
+.cover.empty small{color:var(--muted);font-size:10px;letter-spacing:0;text-transform:none;font-weight:500}
+.hero .cover.empty{background:repeating-linear-gradient(135deg,#2c3138 0 12px,#30363e 12px 24px)}
+
+/* Extraits gratuits */
+.read-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;font-size:14.5px;color:var(--orange);border:2px solid var(--orange);border-radius:8px;padding:9px 16px;cursor:pointer;background:#fff;transition:background .2s,color .2s}
+.read-link:hover{background:var(--orange);color:#fff}
+.showcase .read-link{background:transparent;color:#fff;border-color:rgba(255,255,255,.35);margin-top:18px}
+.showcase .read-link:hover{background:var(--orange);border-color:var(--orange)}
+.ext{background:var(--orange-soft)}
+.ext-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.ext-card{background:#fff;border-radius:14px;padding:26px;box-shadow:var(--shadow);display:flex;gap:22px;align-items:center;cursor:pointer;transition:transform .2s,box-shadow .2s;border:0;text-align:left;font:inherit;color:inherit}
+.ext-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,24,30,.14)}
+.ext-card .cover{flex:none;width:110px}
+.ext-card .k{font-size:12px;font-weight:800;color:var(--orange);letter-spacing:.08em;text-transform:uppercase}
+.ext-card h3{font-size:17px;line-height:1.35;margin:4px 0 8px}
+.ext-card p{font-size:13.5px;color:var(--muted)}
+.ext-card .go{display:inline-block;margin-top:12px;background:var(--orange);color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:7px}
+/* Lecteur */
+.reader{position:fixed;inset:0;z-index:100;background:#0e1013;display:none;flex-direction:column}
+.reader.open{display:flex}
+.rd-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;color:#fff;border-bottom:1px solid #2c3138}
+.rd-top .tt{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rd-top .cnt{flex:none;font-size:13px;color:#aab0b8;font-weight:600}
+.rd-x{flex:none;all:unset;cursor:pointer;width:36px;height:36px;border-radius:8px;background:#2a3037;color:#fff;display:grid;place-items:center;font-size:20px}
+.rd-track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rd-track::-webkit-scrollbar{display:none}
+.rd-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:14px}
+.rd-slide img{max-width:100%;max-height:100%;border-radius:4px;box-shadow:0 20px 60px rgba(0,0,0,.6);background:#fff}
+.rd-end{background:#fff;border-radius:12px;max-width:420px;width:100%;padding:34px 26px;text-align:center}
+.rd-end h3{font-size:24px;line-height:1.25}
+.rd-end p{color:var(--muted);margin:10px 0 22px;font-size:15px}
+.rd-nav{position:absolute;top:50%;transform:translateY(-50%);all:unset;cursor:pointer}
+.rd-btn{position:absolute;top:50%;margin-top:-26px;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;border:0;font-size:24px;cursor:pointer;display:grid;place-items:center}
+.rd-btn:hover{background:var(--orange)}
+.rd-prev{left:18px}.rd-next{right:18px}
+.rd-bar{height:4px;background:#2c3138}.rd-bar i{display:block;height:100%;background:var(--orange);width:0;transition:width .25s}
+.rd-hint{text-align:center;color:#8a9099;font-size:12px;padding:8px}
+
+/* Bonus */
+.bonus{background:var(--light)}
+.bonus-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px;max-width:720px;margin-left:auto;margin-right:auto}
+.b-card{background:#fff;border-radius:12px;padding:26px 20px;text-align:center;box-shadow:var(--shadow);border-top:4px solid var(--orange)}
+.b-card .ic{width:54px;height:54px;border-radius:12px;background:var(--orange-soft);display:grid;place-items:center;margin:0 auto 14px;font-size:24px}
+.b-card h3{font-size:16px}
+.b-card p{font-size:13.5px;color:var(--muted);margin-top:6px}
+
+/* Témoignages */
+.testi{background:var(--dark)}
+.testi h2{color:#fff}
+.testi .sub{color:#aab0b8}
+.tw-grid{columns:3 300px;column-gap:18px;margin-top:40px}
+.tw{break-inside:avoid;margin-bottom:18px;background:#fff;border-radius:14px;padding:22px 22px 18px;position:relative;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.tw::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:4px;border-radius:0 4px 4px 0;background:var(--orange)}
+.tw-tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--orange);background:var(--orange-soft);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.tw-q{font-size:18px;line-height:1.4;font-weight:800;color:var(--ink);margin-bottom:12px;text-wrap:balance}
+.tw-body p{font-size:14.5px;line-height:1.65;color:var(--text);margin-bottom:9px}
+.tw-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.35}
+.tw-foot b{color:var(--ink);font-size:13.5px;white-space:nowrap}
+.tw-av{flex:none;width:36px;height:36px;border-radius:50%;background:#e7f8ee;display:grid;place-items:center;font-size:17px}
+.tw-see{all:unset;cursor:pointer;margin-left:auto;font-size:12.5px;font-weight:700;color:#1f9d55;border:1.5px solid #bfe8cf;border-radius:8px;padding:7px 10px;white-space:nowrap}
+.tw-see:hover{background:#e7f8ee}
+.tw-hint{display:none;text-align:center;color:#aab0b8;font-size:13px;margin-top:14px}
+.tw-dots{display:none}
+.shot-box{position:fixed;inset:0;z-index:110;background:rgba(14,16,19,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.shot-box.open{display:flex}
+.shot-box figure{background:#0b141a;padding:18px;border-radius:14px;max-width:520px;width:100%;max-height:92vh;overflow:auto}
+.shot-box img{width:100%;height:auto;display:block;border-radius:8px}
+.shot-box figcaption{color:#8696a0;font-size:12.5px;text-align:center;margin-top:10px}
+.shot-x{position:absolute;top:14px;right:14px;all:unset;cursor:pointer;width:40px;height:40px;border-radius:10px;background:#2a3037;color:#fff;display:grid;place-items:center;font-size:20px}
+
+/* Auteur */
+.author{background:#fff}
+.a-grid{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center;margin-top:40px}
+.a-photo{aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:var(--orange-soft);border:2px dashed var(--orange);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--orange);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em;text-align:center;gap:4px;box-shadow:var(--shadow)}
+.a-photo.has{border:0}
+.a-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.a-photo small{color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0}
+.a-text .hi{font-size:26px;font-weight:800;color:var(--ink)}
+.a-text .hi span{color:var(--orange)}
+.a-text p{margin-top:12px}
+
+/* Récapitulatif */
+.recap{background:var(--light)}
+.r-box{max-width:620px;margin:40px auto 0;background:#fff;border-radius:14px;box-shadow:0 20px 50px rgba(20,24,30,.12);overflow:hidden}
+.r-head{background:var(--dark);color:#fff;text-align:center;padding:16px;font-weight:800;font-size:18px}
+.r-list{list-style:none;padding:10px 26px}
+.r-list li{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink);font-weight:600}
+.r-list li span:first-child{display:flex;gap:10px;align-items:flex-start}
+.r-list li span:first-child::before{content:"✔";color:var(--orange);font-weight:800}
+.r-list .v{flex:none;font-size:13px;font-weight:700;color:var(--orange);background:var(--orange-soft);padding:3px 10px;border-radius:4px}
+.r-foot{text-align:center;padding:10px 26px 32px}
+.r-total{font-size:15px;color:var(--muted);font-weight:600}
+.r-total s{color:#d23b3b}
+.only{font-size:clamp(34px,6vw,48px);font-weight:900;color:var(--ink);line-height:1.1;margin:8px 0 4px;letter-spacing:-.02em}
+.only span{color:var(--orange)}
+.r-foot .t{font-size:13px;color:var(--muted);margin-bottom:22px}
+
+/* FAQ */
+.faq{background:#fff}
+.qa-list{margin-top:36px}
+.qa{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;background:#fff;box-shadow:0 2px 8px rgba(20,24,30,.04)}
+.qa button{all:unset;cursor:pointer;width:100%;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font-weight:700;color:var(--ink);font-size:15.5px}
+.qa .pl{flex:none;width:26px;height:26px;border-radius:6px;background:var(--orange-soft);color:var(--orange);display:grid;place-items:center;font-weight:800;transition:transform .3s}
+.qa.open .pl{transform:rotate(45deg)}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.qa .a p{padding:0 20px 18px;font-size:15px}
+
+/* Moment décisif */
+.final{background:radial-gradient(ellipse at 50% 120%,#343a43,var(--dark) 60%);text-align:center;color:#fff}
+.final h2{color:#fff}
+.final .dec{color:#c9cdd3;margin:12px 0 22px;font-size:17px}
+.final .dec b{color:var(--orange2)}
+
+footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;padding:26px 20px 100px}
+
+/* Barre mobile */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(30,34,39,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky .cta{width:100%;padding:13px;font-size:16px;box-shadow:0 5px 0 #c4520f}
+
+/* Apparitions */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.pulse{animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 8px 0 #c4520f,0 0 0 0 rgba(242,107,33,.5)}60%{box-shadow:0 8px 0 #c4520f,0 0 0 16px rgba(242,107,33,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  .hero-grid,.a-grid{grid-template-columns:1fr}
+  .who-grid{grid-template-columns:1fr 1fr}
+  .a-photo{max-width:280px;margin:0 auto;width:100%}
+}
+@media (max-width:640px){
+  section{padding:56px 0}
+  .who-grid,.bonus-grid{grid-template-columns:1fr}
+  .mod,.mod:nth-child(even){grid-template-columns:1fr;padding:22px 20px;text-align:left}
+  .mod.wide .art{order:0}
+  .mod .art,.mod:nth-child(even) .art{order:-1}
+  .art .cover{width:120px}
+  .art .ico{width:130px;height:130px}
+  .art svg{width:72px;height:72px}
+  .showcase{padding-top:62px}
+  .covers{gap:12px}
+  .covers .cover{width:88px}
+  .covers .cover:nth-child(2){width:100px}
+  .cta{width:100%;padding:15px 18px;font-size:17px}
+  .step{font-size:15px;padding:12px 16px}
+  .sticky{display:block}
+  .tw-grid{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px -20px 0;padding:0 20px 8px;scrollbar-width:none}
+  .tw-grid::-webkit-scrollbar{display:none}
+  .tw{flex:0 0 86%;scroll-snap-align:center;margin:0}
+  .tw-hint{display:block}
+  .ext-grid{grid-template-columns:1fr}
+  .ext-card{padding:20px;gap:16px}
+  .ext-card .cover{width:88px}
+  .rd-btn{display:none}
+  .a-text .hi{font-size:22px}
+  .a-text .hi span{white-space:nowrap}
+  .r-list{padding:6px 18px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">🎄 <b>OFFRE DES FÊTES</b> · Prix de lancement à 7&nbsp;000&nbsp;FCFA jusqu'au <span class="end-date">24 décembre</span></div>
+
+<!-- 1. HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="pill">Pack Cœur libre, Budget clair</div>
+    <h1>Comment finir l'année sans dettes et entrer en 2027 le cœur léger ?</h1>
+    <p class="lede">2 livres, 1 tableur et 1 cahier pour remettre de l'ordre dans tes finances et dans ton cœur, avant Noël.</p>
+
+    <div class="hero-grid">
+      <div class="showcase">
+        <div class="ribbon">📥 4 ressources à télécharger tout de suite et à garder</div>
+        <div class="covers">
+          <div class="cover float" data-cover="1"></div>
+          <div class="cover float" data-cover="cahier" style="animation-delay:-1.5s"></div>
+          <div class="cover float" data-cover="2" style="animation-delay:-3s"></div>
+        </div>
+        <div class="chips"><span>Tableur de suivi sur 20 semaines</span></div>
+        <a class="read-link" href="#extraits">📖 Lire un extrait gratuit des livres</a>
+      </div>
+
+      <div class="join">
+        <h3>Obtiens le pack <span class="or">« Finir l'année en paix »</span> aujourd'hui</h3>
+        <div class="p">7&nbsp;000 <small>FCFA</small></div>
+        <div class="when">L'offre se termine dans :</div>
+        <div class="cd" data-cd><div><b>00</b><small>jours</small></div><div><b>00</b><small>h</small></div><div><b>00</b><small>min</small></div><div><b>00</b><small>sec</small></div></div>
+        <a class="cta cta-full pulse buy" href="#">Oui, je veux mon pack&nbsp;! <small>Accès immédiat · Mobile money ou carte</small></a>
+        <div class="pay"><div class="lbl">🔒 Paiement sécurisé · Mobile money ou carte</div><div class="pay-crop"><img src="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Payment%20Logos%20in%20a%20Transparent%20Row.png" data-local="images/paiements.webp" onerror="this.onerror=null;this.src=this.dataset.local;this.classList.add('local')" alt="Moyens de paiement acceptés : mobile money (Wave, Moov Money, T-Money, Orange Money, Celtiis Cash, Airtel Money, Free Money) et cartes Visa et Mastercard" width="2172" height="724" loading="lazy"></div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. POUR QUI -->
+<section class="who">
+  <div class="wrap">
+    <h2 class="rv">Ce pack est <span class="or">pour toi si…</span></h2>
+    <div class="who-grid">
+      <div class="who-card rv"><i></i>Tu gagnes ta vie, mais le 15 du mois, il ne reste presque rien.</div>
+      <div class="who-card rv"><i></i>Tu empruntes pour finir le mois, et tu te sens coupable.</div>
+      <div class="who-card rv"><i></i>Tu veux épargner, mais ça n'arrive jamais.</div>
+      <div class="who-card rv"><i></i>Tu portes la famille, les cotisations et les demandes du village.</div>
+      <div class="who-card rv"><i></i>Les questions d'argent créent des tensions dans ton couple.</div>
+      <div class="who-card rv"><i></i>Chaque fin d'année, les fêtes vident tes poches et janvier dure 45 jours.</div>
+      <div class="who-card rv"><i></i>Tu pries, tu donnes, et pourtant tu as l'impression de ne pas avancer.</div>
+      <div class="who-card rv"><i></i>Tu portes des rancunes ou des regrets que tu n'arrives pas à déposer.</div>
+      <div class="who-card rv"><i></i>Tu veux entrer dans la nouvelle année avec un vrai plan : foi, budget, priorités.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. COMMENT ÇA MARCHE -->
+<section class="how">
+  <div class="wrap">
+    <h2 class="rv">Comment ça <span class="or">marche ?</span></h2>
+    <p class="sub rv">Un chapitre par jour suffit. Le tableur te prend 5 minutes le soir.</p>
+    <div class="steps">
+      <div class="step rv"><span class="ic">📥</span><span><b>ÉTAPE 1 :</b> Télécharge tes 4 ressources</span></div>
+      <div class="step rv"><span class="ic">📖</span><span><b>ÉTAPE 2 :</b> Applique un chapitre par jour</span></div>
+      <div class="step rv"><span class="ic">📊</span><span><b>ÉTAPE 3 :</b> Suis tes dépenses chaque soir</span></div>
+    </div>
+    <div class="cta-row rv"><a class="cta buy" href="#">Oui, je veux finir l'année en paix&nbsp;! <small>7 000 FCFA · Accès immédiat</small></a></div>
+  </div>
+</section>
+
+<!-- 4. LES 4 RESSOURCES -->
+<section class="mods">
+  <div class="wrap narrow">
+    <h2 class="rv">Tes 4 ressources <span class="or">pour le cœur et le portefeuille</span></h2>
+    <div class="mods-groups">
+      <div class="mod rv">
+        <div>
+          <span class="tag">Ressource 1 · Comprendre</span>
+          <h3>Les secrets d'une vie financière équilibrée, paisible et prospère</h3>
+          <div class="meta">Livre PDF · 9 chapitres, chacun avec un exercice pratique</div>
+          <ul>
+            <li>Le budget des 5 enveloppes : besoins, épargne, dettes, dons, plaisirs</li>
+            <li>Repérer les « petites fuites » et tenir ton journal d'argent</li>
+            <li>Sortir des dettes et ne plus y retomber</li>
+            <li>Gérer l'argent en couple et en famille</li>
+          </ul>
+          <button class="read-link" data-read="1">📖 Lire les premières pages</button>
+        </div>
+        <div class="art"><div class="cover" data-cover="1"></div></div>
+      </div>
+
+      <div class="mod rv">
+        <div>
+          <span class="tag">Ressource 2 · Préparer les fêtes</span>
+          <h3>Fêter avec sagesse : allier finances et foi pour finir l'année en paix</h3>
+          <div class="meta">Livre PDF · 5 chapitres</div>
+          <ul>
+            <li>Ton plan financier prophétique des fêtes, poste par poste</li>
+            <li>Le tableau du discernement contre la comparaison et le gaspillage</li>
+            <li>Les 6 erreurs financières à éviter pendant les fêtes</li>
+            <li>Redémarrer après les fêtes, sans janvier interminable</li>
+          </ul>
+          <button class="read-link" data-read="2">📖 Lire les premières pages</button>
+        </div>
+        <div class="art"><div class="cover" data-cover="2"></div></div>
+      </div>
+
+      <div class="mod wide rv">
+        <div>
+          <span class="tag">Ressource 3 · Suivre</span>
+          <h3>Le tableur « Suivi des dépenses »</h3>
+          <div class="meta">Excel · 20 semaines · s'ouvre aussi sur téléphone</div>
+          <ul>
+            <li>Revenus, dépenses fixes, variables et accessoires, jour par jour</li>
+            <li>Dîme, offrandes et dons ont leur propre ligne</li>
+            <li>Tu écris le montant, les totaux se calculent seuls</li>
+          </ul>
+        </div>
+        <div class="art shot"><img src="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/apercu-tableur.webp" data-local="images/apercu-tableur.webp" onerror="this.onerror=null;this.src=this.dataset.local" alt="Aperçu du tableur Suivi des dépenses : revenus et dépenses jour par jour, onglets Semaine 1 à Semaine 20" width="1200" height="523" loading="lazy"></div>
+      </div>
+
+      <div class="mod rv">
+        <div>
+          <span class="tag">Ressource 4 · Se libérer</span>
+          <h3>Le cahier « Cœur à Cœur : un rendez-vous sincère avec soi-même »</h3>
+          <div class="meta">Cahier à remplir · 10 étapes</div>
+          <ul>
+            <li>Faire le point, accueillir ses émotions, se pardonner, pardonner aux autres</li>
+            <li>Renouer avec Dieu et faire la paix avec tes finances</li>
+            <li>Lettres guidées, inventaire du pardon, rituels de lâcher-prise</li>
+            <li>Le suivi de ta paix intérieure sur 4 semaines</li>
+          </ul>
+        </div>
+        <div class="art"><div class="cover" data-cover="cahier"></div></div>
+      </div>
+    </div>
+    <div class="cta-row rv"><a class="cta buy" href="#">Je veux les 4 ressources&nbsp;! <small>7 000 FCFA · Téléchargement immédiat</small></a></div>
+  </div>
+</section>
+
+<!-- 4b. EXTRAITS GRATUITS -->
+<section class="ext" id="extraits">
+  <div class="wrap">
+    <h2 class="rv">Lis un extrait <span class="or">avant de décider</span></h2>
+    <p class="sub rv">Le sommaire, l'introduction et le début du chapitre 1 de chaque livre. Gratuit, sans inscription : tu sais exactement ce que tu achètes.</p>
+    <div class="ext-grid">
+      <button class="ext-card rv" data-read="1">
+        <div class="cover" data-cover="1"></div>
+        <div><div class="k">Livre 1 · <span data-np="1"></span> pages offertes</div><h3>Les secrets d'une vie financière équilibrée, paisible et prospère</h3><p>Sommaire, introduction et début du chapitre 1 avec son exercice.</p><span class="go">📖 Lire l'extrait</span></div>
+      </button>
+      <button class="ext-card rv" data-read="2">
+        <div class="cover" data-cover="2"></div>
+        <div><div class="k">Livre 2 · <span data-np="2"></span> pages offertes</div><h3>Fêter avec sagesse : allier finances et foi pour finir l'année en paix</h3><p>Table des matières, introduction et début du chapitre 1.</p><span class="go">📖 Lire l'extrait</span></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BONUS -->
+<section class="bonus">
+  <div class="wrap">
+    <h2 class="rv">Et en plus, <span class="or">pour toi&nbsp;!</span></h2>
+    <div class="bonus-grid">
+      <div class="b-card rv"><div class="ic">♾️</div><h3>Accès à vie</h3><p>Tes 4 fichiers t'appartiennent. Tu les gardes et tu y reviens quand tu veux.</p></div>
+      <div class="b-card rv"><div class="ic">🔄</div><h3>Mises à jour gratuites</h3><p>Chaque amélioration des fichiers t'est offerte, sans rien payer de plus.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TÉMOIGNAGES : messages WhatsApp reçus (texte recopié mot pour mot, capture d'origine dans temoignages/) -->
+<section class="testi">
+  <div class="wrap">
+    <h2 class="rv">Ne nous crois pas <span class="or">sur parole…</span></h2>
+    <p class="sub rv">Voici ce qu'ils nous ont écrit sur WhatsApp après avoir pris le pack. Touche « Voir le message » pour lire la capture d'origine.</p>
+    <div class="tw-grid">
+      <article class="tw rv">
+        <div class="tw-tag">Livre « Fêter avec sagesse »</div>
+        <h3 class="tw-q">«&nbsp;Je veux apprendre à célébrer sans gaspiller et sans m'endetter.&nbsp;»</h3>
+        <div class="tw-body"><p>Chaque année, je dépensais énormément pendant les fêtes et je regrettais mes décisions en janvier.</p><p>Cette année, je ne voulais plus recommencer. Lorsque j'ai vu le Pack Cœur libre, Budget clair, j'ai compris que c'était exactement le genre d'accompagnement dont j'avais besoin.</p><p>J'ai donc acheté le pack.</p><p>Le livre consacré à la préparation financière des fêtes m'intéresse particulièrement. Je veux apprendre à célébrer sans gaspiller et sans m'endetter.</p><p>Je suis contente d'avoir décidé de préparer cette période autrement.</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Une cliente</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.32%20PM.jpeg" data-local="temoignages/3.webp">Voir le message</button></div>
+      </article>
+      <article class="tw rv">
+        <div class="tw-tag">Tableur de suivi</div>
+        <h3 class="tw-q">«&nbsp;Je ne faisais presque jamais attention aux petites dépenses.&nbsp;»</h3>
+        <div class="tw-body"><p>Depuis que j'ai acheté le pack, j'ai commencé à utiliser le tableur. Je me suis rendu compte que je ne faisais presque jamais attention aux petites dépenses.</p><p>Désormais, je veux prendre quelques minutes chaque soir pour faire le point.</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Un client</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.33%20PM.jpeg" data-local="temoignages/4.webp">Voir le message</button></div>
+      </article>
+      <article class="tw rv">
+        <div class="tw-tag">Tableur de suivi</div>
+        <h3 class="tw-q">«&nbsp;Aujourd'hui, j'ai un outil concret pour m'aider à mieux organiser mes entrées et sorties d'argent.&nbsp;»</h3>
+        <div class="tw-body"><p>Je pensais que les méthodes de budget étaient réservées aux personnes qui touchent un salaire fixe.</p><p>Lorsque j'ai découvert ce pack, j'ai pris le temps de regarder les différentes ressources. Le tableur de suivi des revenus et des dépenses a particulièrement attiré mon attention.</p><p>J'ai décidé de l'acheter pour enfin commencer à suivre sérieusement mon argent.</p><p>Aujourd'hui, j'ai un outil concret pour m'aider à mieux organiser mes entrées et sorties d'argent.</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Témoignage client</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.31%20PM.jpeg" data-local="temoignages/1.webp">Voir le message</button></div>
+      </article>
+      <article class="tw rv">
+        <div class="tw-tag">Les 2 livres</div>
+        <h3 class="tw-q">«&nbsp;Les livres ne se limitent pas aux explications.&nbsp;»</h3>
+        <div class="tw-body"><p>Ce que j'apprécie depuis que j'ai acheté le pack, c'est que les livres ne se limitent pas aux explications.</p><p>Il y a des exercices pratiques qui m'invitent à examiner mes habitudes et à prendre des décisions concrètes.</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Témoignage client</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.34%20PM%20(1).jpeg" data-local="temoignages/5.webp">Voir le message</button></div>
+      </article>
+      <article class="tw rv">
+        <div class="tw-tag">Cahier Cœur à Cœur</div>
+        <h3 class="tw-q">«&nbsp;J'ai commencé à réfléchir à mes regrets, à mes blessures et au pardon de moi-même.&nbsp;»</h3>
+        <div class="tw-body"><p>Au départ, je pensais que ce pack parlait uniquement d'argent. Mais lorsque j'ai découvert qu'il contenait aussi un cahier consacré à la guérison intérieure, j'ai été encore plus intéressée.</p><p>J'ai décidé de prendre le pack parce que je voulais travailler sur mes finances, mais aussi sur certaines choses que je gardais dans mon cœur.</p><p>Le cahier Cœur à Cœur m'a particulièrement interpellée. J'ai commencé à réfléchir à mes regrets, à mes blessures et au pardon de moi-même.</p><p>Je trouve intéressant de pouvoir travailler sur ces deux dimensions avec les ressources d'un même pack</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Une cliente</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.32%20PM%20(1).jpeg" data-local="temoignages/2.webp">Voir le message</button></div>
+      </article>
+      <article class="tw rv">
+        <div class="tw-tag">Le pack complet</div>
+        <h3 class="tw-q">«&nbsp;J'ai apprécié l'approche qui associe la foi, la discipline financière et le développement personnel.&nbsp;»</h3>
+        <div class="tw-body"><p>Je voulais commencer la nouvelle année avec de meilleures habitudes. Lorsque j'ai découvert le pack, j'ai apprécié l'approche qui associe la foi, la discipline financière et le développement personnel. J'ai décidé de le prendre pour commencer ce travail dès maintenant</p></div>
+        <div class="tw-foot"><span class="tw-av">💬</span><span><b>Témoignage client</b><br>via WhatsApp</span><button class="tw-see" data-shot="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Temoignages/WhatsApp%20Image%202026-11-27%20at%205.04.34%20PM.jpeg" data-local="temoignages/6.webp">Voir le message</button></div>
+      </article>
+    </div>
+    <div class="tw-hint">← Glisse pour lire les 6 témoignages →</div>
+    <div class="cta-row rv"><a class="cta buy" href="#">Oui, je commence aujourd'hui&nbsp;! <small>7 000 FCFA · Accès immédiat</small></a></div>
+  </div>
+</section>
+
+<!-- 7. AUTEUR -->
+<section class="author">
+  <div class="wrap">
+    <h2 class="rv">Et si cette année, <span class="or">tu finissais vraiment en paix ?</span></h2>
+    <div class="a-grid">
+      <div class="a-photo rv" id="photo-auteur">📷 Photo de l'auteur<small>Format portrait 4:5</small></div>
+      <div class="a-text rv">
+        <div class="hi">Je suis <span>Voltère AMOUSSOU.</span></div>
+        <p>Coach de vie et auteur, j'accompagne de nombreuses personnes vers la guérison intérieure et une vie équilibrée.</p>
+        <p>Ce que j'ai appris, c'est qu'on ne remet pas de l'ordre dans son argent avec un cœur encombré. Les fins de mois difficiles, les dettes des fêtes, les tensions à la maison : tout ça est lié à ce qu'on porte à l'intérieur.</p>
+        <p>C'est pour ça que ce pack travaille les deux en même temps : <b style="color:var(--ink)">ton portefeuille et ton cœur</b>, à la lumière de la foi et adapté à nos réalités : famille élargie, cotisations, dîme et offrandes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. RÉCAPITULATIF -->
+<section class="recap" id="offre">
+  <div class="wrap">
+    <h2 class="rv">Récapitulatif de <span class="or">tout ce que tu reçois</span></h2>
+    <div class="r-box rv">
+      <div class="r-head">Pack « Finir l'année en paix »</div>
+      <ul class="r-list">
+        <li><span>Livre « Les secrets d'une vie financière équilibrée »</span><span class="v" data-v="livre1">Inclus</span></li>
+        <li><span>Livre « Fêter avec sagesse »</span><span class="v" data-v="livre2">Inclus</span></li>
+        <li><span>Tableur « Suivi des dépenses » (20 semaines)</span><span class="v" data-v="tableur">Inclus</span></li>
+        <li><span>Cahier « Cœur à Cœur » (10 étapes)</span><span class="v" data-v="cahier">Inclus</span></li>
+        <li><span>Bonus : accès à vie</span><span class="v" data-v="bonus1">Inclus</span></li>
+        <li><span>Bonus : mises à jour gratuites</span><span class="v" data-v="bonus2">Inclus</span></li>
+      </ul>
+      <div class="r-foot">
+        <div class="r-total" id="r-total">Valeur totale : <s></s></div>
+        <div class="only">AUJOURD'HUI <span>7&nbsp;000&nbsp;FCFA</span></div>
+        <div class="t">Un seul paiement · Mobile money ou carte</div>
+        <a class="cta cta-full buy" href="#">Oui, je veux mon pack&nbsp;! <small>Accès immédiat après paiement</small></a>
+        <div class="pay"><div class="lbl">🔒 Paiement sécurisé · Mobile money ou carte</div><div class="pay-crop"><img src="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Payment%20Logos%20in%20a%20Transparent%20Row.png" data-local="images/paiements.webp" onerror="this.onerror=null;this.src=this.dataset.local;this.classList.add('local')" alt="Moyens de paiement acceptés : mobile money (Wave, Moov Money, T-Money, Orange Money, Celtiis Cash, Airtel Money, Free Money) et cartes Visa et Mastercard" width="2172" height="724" loading="lazy"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. OBJECTIONS -->
+<section class="faq">
+  <div class="wrap narrow">
+    <h2 class="rv">Tu te poses <span class="or">sûrement la question</span></h2>
+    <div class="qa-list">
+      <div class="qa rv"><button>« Je n'ai pas d'argent, c'est justement mon problème. »<span class="pl">+</span></button><div class="a"><p>C'est justement pour ça. 7 000 FCFA, c'est souvent ce qui part en une semaine dans des dépenses qu'on ne remarque même pas. Le tableur t'aide à repérer ces fuites dès la première semaine.</p></div></div>
+      <div class="qa rv"><button>« Je gagne trop peu, ou mes revenus sont irréguliers. »<span class="pl">+</span></button><div class="a"><p>Moins on a, plus chaque franc compte. Les 5 enveloppes marchent avec n'importe quel revenu. Pour les commerçants et indépendants, le livre t'apprend à partir de ton revenu moyen, et le tableur suit tes entrées jour par jour.</p></div></div>
+      <div class="qa rv"><button>« Dieu pourvoira, pas besoin de budget. »<span class="pl">+</span></button><div class="a"><p>Oui, et il nous demande aussi d'être de bons intendants de ce qu'il nous confie. La fourmi prépare en été pour l'hiver. Planifier, c'est un acte de foi, pas un manque de foi.</p></div></div>
+      <div class="qa rv"><button>« Je n'ai pas le temps de lire. »<span class="pl">+</span></button><div class="a"><p>Les chapitres sont courts, chacun avec un exercice concret. Un chapitre par jour suffit. Le tableur ne demande que quelques minutes le soir.</p></div></div>
+      <div class="qa rv"><button>« Je ne sais pas utiliser Excel. »<span class="pl">+</span></button><div class="a"><p>Le tableur est déjà prêt. Tu écris ton montant dans la bonne case, les totaux se font tout seuls. Il s'ouvre aussi sur téléphone.</p></div></div>
+      <div class="qa rv"><button>« Ma famille ne me laissera pas réduire les dépenses des fêtes. »<span class="pl">+</span></button><div class="a"><p>« Fêter avec sagesse » montre comment associer la famille au plan, célébrer simplement sans gaspiller, et faire de la fête un moment qui honore Dieu plutôt qu'une compétition.</p></div></div>
+      <div class="qa rv"><button>« J'ai trop de dettes, c'est trop tard. »<span class="pl">+</span></button><div class="a"><p>Un chapitre entier explique comment sortir des dettes et ne plus y retomber. Il n'est jamais trop tard : on commence là où on est.</p></div></div>
+      <div class="qa rv"><button>« Le pardon, c'est trop dur. Je ne suis pas prêt. »<span class="pl">+</span></button><div class="a"><p>Le cahier avance à ton rythme, une étape par jour ou par semaine. Il explique aussi ce que le pardon n'est pas : pardonner, ce n'est ni oublier, ni excuser.</p></div></div>
+      <div class="qa rv"><button>« Est-ce que c'est pour ma religion ? »<span class="pl">+</span></button><div class="a"><p>Les livres s'appuient surtout sur la Bible et citent aussi le Coran sur la mesure et le refus du gaspillage. Les principes de sagesse qu'ils enseignent parlent à tout croyant.</p></div></div>
+      <div class="qa rv"><button>« Je trouve des conseils gratuits sur internet. »<span class="pl">+</span></button><div class="a"><p>Des conseils éparpillés, souvent pensés pour l'Occident. Ici, une démarche complète, ancrée dans la foi et faite pour nos réalités : famille élargie, cotisations, fêtes, dîme et offrandes.</p></div></div>
+      <div class="qa rv"><button>« Mon téléphone est plein / je n'ai pas d'imprimante. »<span class="pl">+</span></button><div class="a"><p>Les 4 fichiers sont légers. Le cahier peut se remplir dans un simple carnet en suivant les questions, ou s'imprimer dans n'importe quel cybercafé.</p></div></div>
+      <div class="qa rv"><button>« Je dois d'abord en parler à mon conjoint. »<span class="pl">+</span></button><div class="a"><p>Excellente idée. Un chapitre entier est consacré à l'argent en couple et en famille. Lisez-le ensemble et faites votre budget à deux.</p></div></div>
+      <div class="qa rv"><button>« Je verrai après les fêtes. »<span class="pl">+</span></button><div class="a"><p>Après les fêtes, l'argent est déjà dépensé. C'est maintenant qu'on prépare son plan, pas le 2 janvier.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. MOMENT DÉCISIF -->
+<section class="final">
+  <div class="wrap narrow">
+    <h2 class="rv">C'est ton <span class="or">moment décisif</span></h2>
+    <p class="dec rv">Tu peux refaire le même mois de janvier. Ou décider <b>maintenant</b>, pendant qu'il est encore temps.</p>
+    <div class="cd light rv" data-cd><div><b>00</b><small>jours</small></div><div><b>00</b><small>h</small></div><div><b>00</b><small>min</small></div><div><b>00</b><small>sec</small></div></div>
+    <div class="rv" style="margin-top:26px"><a class="cta pulse buy" href="#">Oui, je finis l'année en paix&nbsp;! <small>7 000 FCFA · Accès immédiat</small></a></div>
+    <div class="pay rv"><div class="lbl">🔒 Paiement sécurisé · Mobile money ou carte</div><div class="pay-crop"><img src="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Payment%20Logos%20in%20a%20Transparent%20Row.png" data-local="images/paiements.webp" onerror="this.onerror=null;this.src=this.dataset.local;this.classList.add('local')" alt="Moyens de paiement acceptés : mobile money (Wave, Moov Money, T-Money, Orange Money, Celtiis Cash, Airtel Money, Free Money) et cartes Visa et Mastercard" width="2172" height="724" loading="lazy"></div></div>
+  </div>
+</section>
+
+<footer>© 2026 Voltère AMOUSSOU · Pack Cœur libre, Budget clair · Paiement et livraison via Chariow</footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-label="Extrait gratuit">
+  <div class="rd-top"><div class="tt" id="rd-title"></div><div class="cnt" id="rd-count"></div><button class="rd-x" id="rd-close" aria-label="Fermer">✕</button></div>
+  <div class="rd-bar"><i id="rd-bar"></i></div>
+  <div style="position:relative;flex:1;display:flex;min-height:0">
+    <div class="rd-track" id="rd-track"></div>
+    <button class="rd-btn rd-prev" id="rd-prev" aria-label="Page précédente">‹</button>
+    <button class="rd-btn rd-next" id="rd-next" aria-label="Page suivante">›</button>
+  </div>
+  <div class="rd-hint">Glisse pour tourner les pages</div>
+</div>
+
+<div class="shot-box" id="shot-box" role="dialog" aria-modal="true" aria-label="Capture du message WhatsApp">
+  <button class="shot-x" id="shot-x" aria-label="Fermer" style="position:absolute;top:14px;right:14px">✕</button>
+  <figure><img id="shot-img" alt="Capture du message WhatsApp du client"><figcaption>Capture d'origine du message reçu sur WhatsApp</figcaption></figure>
+</div>
+
+<div class="sticky" id="sticky"><a class="cta buy" href="#">Obtenir le pack — 7&nbsp;000&nbsp;FCFA</a></div>
+
+<script>
+// Boutons → Chariow + InitiateCheckout
+document.querySelectorAll('.buy').forEach(function(b){
+  b.href=window.CHARIOW_URL;
+  b.addEventListener('click',function(){ if(window.fbq) fbq('track','InitiateCheckout',{value:window.PRICE,currency:'XOF',content_name:'Pack Coeur libre Budget clair'}); });
+});
+
+// Couvertures des livres
+var TITRES={1:"Les secrets d'une vie financière équilibrée",2:"Fêter avec sagesse",cahier:"Cœur à Cœur"};
+document.querySelectorAll('[data-cover]').forEach(function(el){
+  var n=el.getAttribute('data-cover'),url=n==='cahier'?window.COVER_CAHIER:window['COVER_LIVRE_'+n];
+  function vide(){el.classList.add('empty');el.innerHTML='Couverture<br>'+(n==='cahier'?'cahier':'livre 0'+n)+'<small>Format 2:3</small>';}
+  var sec=window.COVER_SECOURS&&window.COVER_SECOURS[n];
+  if(url){var img=new Image();img.alt='Couverture « '+TITRES[n]+' »';
+    if(/^https?:/.test(url)&&n!=='cahier')el.classList.add('photo');
+    img.onerror=function(){if(sec&&img.getAttribute('src')!==sec){el.classList.remove('photo');img.src=sec}else{img.remove();vide()}};
+    img.src=url;el.appendChild(img);} else vide();
+});
+
+// Lecteur d'extraits
+(function(){
+  var rd=document.getElementById('reader'),tr=document.getElementById('rd-track'),cnt=document.getElementById('rd-count'),bar=document.getElementById('rd-bar'),cur=0,total=0,livre=0,finSent=false;
+  document.querySelectorAll('[data-np]').forEach(function(e){e.textContent=window.EXTRAITS[e.getAttribute('data-np')].pages});
+  function open(n){
+    var ex=window.EXTRAITS[n]; livre=n; finSent=false; tr.innerHTML='';
+    document.getElementById('rd-title').textContent='Extrait gratuit · '+ex.titre;
+    for(var i=1;i<=ex.pages;i++){var sl=document.createElement('div');sl.className='rd-slide';var im=new Image();im.alt='Page '+i+' de l\'extrait';im.loading=i<3?'eager':'lazy';var nom=String(i).padStart(2,'0')+'.webp';im.setAttribute('data-local','extraits/livre'+n+'/'+nom);im.onerror=function(){this.onerror=null;this.src=this.getAttribute('data-local')};im.src=ex.lien?ex.lien+nom:'extraits/livre'+n+'/'+nom;sl.appendChild(im);tr.appendChild(sl);}
+    var end=document.createElement('div');end.className='rd-slide';
+    end.innerHTML='<div class="rd-end"><div class="cover" data-c style="width:110px;margin:0 auto 18px"></div><h3>La suite est <span class="or">dans le pack.</span></h3><p>Les 2 livres complets, le tableur de suivi et le cahier Cœur à Cœur.</p><a class="cta cta-full buy" href="'+window.CHARIOW_URL+'">Je veux la suite&nbsp;! <small>7 000 FCFA · Accès immédiat</small></a><button class="read-link" id="rd-other" style="margin-top:16px">📖 Lire l\'extrait de l\'autre livre</button></div>';
+    tr.appendChild(end);
+    var c=end.querySelector('[data-c]'),u=window['COVER_LIVRE_'+n],sc=window.COVER_SECOURS&&window.COVER_SECOURS[n];if(u){var ci=new Image();ci.onerror=function(){ci.onerror=null;if(sc)ci.src=sc};ci.src=u;ci.style.cssText='width:100%;height:100%;object-fit:cover';c.className='cover';c.appendChild(ci)}else c.remove();
+    end.querySelector('.buy').addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{value:window.PRICE,currency:'XOF',content_name:'Pack Coeur libre Budget clair'})});
+    end.querySelector('#rd-other').addEventListener('click',function(){open(n==1?2:1)});
+    total=ex.pages+1; cur=0; rd.classList.add('open'); document.body.style.overflow='hidden'; tr.scrollLeft=0; upd();
+    if(window.fbq) fbq('trackCustom','LectureExtrait',{livre:n});
+  }
+  function upd(){cnt.textContent=cur<total-1?('Page '+(cur+1)+' / '+(total-1)):'Fin de l\'extrait';bar.style.width=((cur+1)/total*100)+'%';
+    if(cur===total-1&&!finSent){finSent=true;if(window.fbq)fbq('trackCustom','ExtraitTermine',{livre:livre})}}
+  function go(i){i=Math.max(0,Math.min(total-1,i));tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'})}
+  tr.addEventListener('scroll',function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);if(i!==cur){cur=i;upd()}},{passive:true});
+  function close(){rd.classList.remove('open');document.body.style.overflow=''}
+  document.getElementById('rd-close').onclick=close;
+  document.getElementById('rd-prev').onclick=function(){go(cur-1)};
+  document.getElementById('rd-next').onclick=function(){go(cur+1)};
+  addEventListener('keydown',function(e){if(!rd.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+  document.querySelectorAll('[data-read]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-read'))})});
+  window.ouvrirExtrait=open;
+})();
+
+// Captures des témoignages
+(function(){var box=document.getElementById('shot-box'),img=document.getElementById('shot-img');
+  document.querySelectorAll('.tw-see').forEach(function(b){b.addEventListener('click',function(){img.onerror=function(){img.onerror=null;img.src=b.getAttribute('data-local')};img.src=b.getAttribute('data-shot');box.classList.add('open');document.body.style.overflow='hidden'})});
+  function close(){box.classList.remove('open');document.body.style.overflow=''}
+  document.getElementById('shot-x').onclick=close;box.addEventListener('click',function(e){if(e.target===box)close()});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open'))close()});
+})();
+
+// Photo de l'auteur
+(function(){var el=document.getElementById('photo-auteur');if(window.PHOTO_AUTEUR){var img=new Image();img.alt='Voltère AMOUSSOU';img.onload=function(){el.innerHTML='';el.classList.add('has');el.appendChild(img)};img.onerror=function(){img.onerror=null;if(window.PHOTO_AUTEUR_SECOURS)img.src=window.PHOTO_AUTEUR_SECOURS};img.src=window.PHOTO_AUTEUR;}})();
+
+// Valeurs du récapitulatif
+document.querySelectorAll('[data-v]').forEach(function(el){var v=window.VALEURS[el.getAttribute('data-v')];if(v)el.textContent=v;});
+(function(){var t=document.getElementById('r-total');if(window.VALEUR_TOTALE){t.querySelector('s').textContent=window.VALEUR_TOTALE}else{t.style.display='none'}})();
+
+// Compte à rebours + date de fin
+(function(){
+  var end=new Date(window.OFFER_END),mois=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+  document.querySelectorAll('.end-date').forEach(function(e){e.textContent=end.getDate()+' '+mois[end.getMonth()]});
+  function p(n){return String(n).padStart(2,'0')}
+  function tick(){var r=Math.max(0,end.getTime()-Date.now()),v=[Math.floor(r/864e5),Math.floor(r/36e5)%24,Math.floor(r/6e4)%60,Math.floor(r/1e3)%60];
+    document.querySelectorAll('[data-cd]').forEach(function(c){c.querySelectorAll('b').forEach(function(b,i){b.textContent=p(v[i])})});}
+  tick();setInterval(tick,1000);
+})();
+
+// FAQ
+document.querySelectorAll('.qa button').forEach(function(b){b.addEventListener('click',function(){var q=b.parentElement,a=q.querySelector('.a'),o=q.classList.toggle('open');a.style.maxHeight=o?a.scrollHeight+'px':0;});});
+
+// Apparitions + barre mobile
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var st=document.getElementById('sticky');
+addEventListener('scroll',function(){var nearEnd=(innerHeight+scrollY)>(document.body.scrollHeight-500);st.classList.toggle('show',scrollY>900&&!nearEnd)},{passive:true});
+</script>
+</body>
+</html>
