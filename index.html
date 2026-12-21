@@ -2,9 +2,6 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=10d5bfa3-33b3-4b5e-882e-34d655f0c639
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Finir l'année en paix — Pack Cœur libre, Budget clair</title>
 <meta name="description" content="2 livres, 1 tableur et 1 cahier pour finir l'année en paix et commencer la nouvelle en prospérité : un budget qui marche, des fêtes sans dettes et un cœur libéré. 7 000 FCFA.">
@@ -12,7 +9,7 @@
 <meta property="og:description" content="Un budget qui marche, des fêtes sans dettes et un cœur libéré. 4 ressources à télécharger et garder.">
 <!-- Aperçu du lien (WhatsApp, Facebook…) : image hébergée sur ton R2. Si tu changes d'adresse (nom de domaine), mets-la dans og:url -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://on-continue.netlify.app/">
+<meta property="og:url" content="https://coeurlibre.bigevolution.shop/">
 <meta property="og:image" content="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/apercu-partage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -28,7 +25,7 @@
 <!-- ============ RÉGLAGES DU TUNNEL (à remplir) ============ -->
 <script>
   // 1. Ton lien de paiement Chariow (tous les boutons de la page l'utilisent)
-  window.CHARIOW_URL = "CHARIOW_LINK_HERE";
+  window.CHARIOW_URL = "https://faamhsoq.mychariow.shop/pack-epargne/checkout";
   // 2. L'identifiant de ton pixel Meta (laisse vide pour désactiver)
   window.META_PIXEL_ID = "";
   // 3. Fin de l'offre au prix de 7 000 FCFA (heure de Cotonou / Lagos)
@@ -39,7 +36,7 @@
   window.COVER_LIVRE_1 = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/WhatsApp%20Image%202026-11-27%20PM.jpeg";
   window.COVER_LIVRE_2 = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/WhatsApp%20Image%202026-11-27%20at%204.00.14%20PM.jpeg";
   //    Couvertures de secours (dans le dossier images/), utilisées si un lien ci-dessus ne répond pas
-  window.COVER_SECOURS = { 1:"images/couverture-livre-1.webp", 2:"images/couverture-livre-2.webp", cahier:"images/couverture-cahier.webp" };
+  window.COVER_SECOURS = { 1:"images/livre-1-photo.jpg", 2:"images/livre-2-photo.jpg", cahier:"images/couverture-cahier.webp" };
   window.COVER_CAHIER = "https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/couverture-cahier.webp";
   // 5b. Extraits gratuits : nombre de pages dans extraits/livre1/ et extraits/livre2/ (01.webp, 02.webp…)
   window.EXTRAITS = {
@@ -158,6 +155,20 @@ h3{font-size:19px;font-weight:700}
 .step .ic{flex:none;width:30px;height:30px;border-radius:5px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:15px}
 .step b{font-weight:800}
 
+/* Douleurs */
+.hero .lede .q{display:block;color:#fff;font-size:clamp(19px,2.4vw,23px);font-weight:800;line-height:1.35;margin-bottom:10px;text-wrap:balance}
+.pain-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.pc{background:#fff;border-radius:12px;padding:24px 22px;box-shadow:var(--shadow);border-top:4px solid #e5484d}
+.pc h3{font-size:17px;line-height:1.35;margin-bottom:10px;text-wrap:balance}
+.pc p{font-size:14.5px;line-height:1.65}
+.why{margin:48px auto 0;max-width:820px;background:var(--dark);color:#c9cdd3;border-radius:16px;padding:38px 34px}
+.why h2{color:#fff;margin-bottom:24px}
+.why ul{list-style:none;display:grid;gap:16px}
+.why li{position:relative;padding-left:40px;font-size:15.5px;line-height:1.6}
+.why li::before{content:"✔";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:7px;background:var(--orange);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+.why li b{display:block;color:#fff;font-size:17px;margin-bottom:2px}
+.why-end{margin-top:26px;padding-top:20px;border-top:1px solid #3a4049;color:#fff;font-weight:700;font-size:17px;text-align:center;text-wrap:balance}
+
 /* Les 4 ressources (style modules) */
 .mods{background:#fff}
 .mod{display:grid;grid-template-columns:1fr 190px;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 28px;box-shadow:var(--shadow);margin-top:22px}
@@ -169,6 +180,11 @@ h3{font-size:19px;font-weight:700}
 .mod ul{list-style:none}
 .mod li{position:relative;padding:4px 0 4px 22px;font-size:14.5px}
 .mod li::before{content:"";position:absolute;left:2px;top:12px;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+.mod .solves{font-size:13px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin:2px 0 8px}
+.mod ul.pb li{padding:7px 0 7px 30px;font-size:14.5px;line-height:1.5;border-top:1px solid var(--line)}
+.mod ul.pb li:first-child{border-top:0}
+.mod ul.pb li::before{content:"✔";top:8px;left:0;width:20px;height:20px;border-radius:5px;background:var(--orange);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center}
+.mod ul.pb li b{display:block;color:var(--ink);font-weight:700}
 .art{display:flex;justify-content:center}
 .art .cover{width:140px}
 .art .ico{width:170px;height:170px;border-radius:50%;background:var(--orange-soft);display:grid;place-items:center}
@@ -320,11 +336,13 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
 @media (max-width:860px){
   .hero-grid,.a-grid{grid-template-columns:1fr}
   .who-grid{grid-template-columns:1fr 1fr}
+  .pain-grid{grid-template-columns:1fr 1fr}
   .a-photo{max-width:280px;margin:0 auto;width:100%}
 }
 @media (max-width:640px){
   section{padding:56px 0}
-  .who-grid,.bonus-grid{grid-template-columns:1fr}
+  .who-grid,.bonus-grid,.pain-grid{grid-template-columns:1fr}
+  .why{padding:30px 20px}
   .mod,.mod:nth-child(even){grid-template-columns:1fr;padding:22px 20px;text-align:left}
   .mod.wide .art{order:0}
   .mod .art,.mod:nth-child(even) .art{order:-1}
@@ -361,7 +379,7 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
   <div class="wrap">
     <div class="pill">Pack Cœur libre, Budget clair</div>
     <h1>Comment finir l'année sans dettes et entrer en 2027 le cœur léger ?</h1>
-    <p class="lede">2 livres, 1 tableur et 1 cahier pour remettre de l'ordre dans tes finances et dans ton cœur, avant Noël.</p>
+    <p class="lede"><b class="q">Pourquoi ton argent disparaît‑il avant la fin du mois, même quand tu fais des efforts ?</b>Ce pack t'aide à reprendre le contrôle de ton argent, à passer les fêtes sans t'endetter et à libérer ton cœur de ce qui le retient, pour entrer dans la nouvelle année en paix.</p>
 
     <div class="hero-grid">
       <div class="showcase">
@@ -371,8 +389,6 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
           <div class="cover float" data-cover="cahier" style="animation-delay:-1.5s"></div>
           <div class="cover float" data-cover="2" style="animation-delay:-3s"></div>
         </div>
-        <div class="chips"><span>Tableur de suivi sur 20 semaines</span></div>
-        <a class="read-link" href="#extraits">📖 Lire un extrait gratuit des livres</a>
       </div>
 
       <div class="join">
@@ -405,17 +421,31 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
   </div>
 </section>
 
-<!-- 3. COMMENT ÇA MARCHE -->
+<!-- 3. LES DOULEURS ET POURQUOI AGIR MAINTENANT -->
 <section class="how">
   <div class="wrap">
-    <h2 class="rv">Comment ça <span class="or">marche ?</span></h2>
-    <p class="sub rv">Un chapitre par jour suffit. Le tableur te prend 5 minutes le soir.</p>
-    <div class="steps">
-      <div class="step rv"><span class="ic">📥</span><span><b>ÉTAPE 1 :</b> Télécharge tes 4 ressources</span></div>
-      <div class="step rv"><span class="ic">📖</span><span><b>ÉTAPE 2 :</b> Applique un chapitre par jour</span></div>
-      <div class="step rv"><span class="ic">📊</span><span><b>ÉTAPE 3 :</b> Suis tes dépenses chaque soir</span></div>
+    <h2 class="rv">Tu te reconnais dans <span class="or">une de ces situations ?</span></h2>
+    <p class="sub rv">C'est ce que vivent beaucoup de familles, chaque fin de mois et chaque fin d'année.</p>
+    <div class="pain-grid">
+      <div class="pc rv"><h3>Le salaire tombe le 25. Le 10, tu refais déjà les comptes.</h3><p>Le loyer, la scolarité, les petites courses, le crédit téléphone… Et il ne reste plus rien. Le pire, c'est que tu ne sais même pas où l'argent est passé.</p></div>
+      <div class="pc rv"><h3>Ton téléphone sonne. Encore une demande d'argent.</h3><p>La famille, une cotisation, un mariage, un deuil. Tu dis oui parce que tu ne veux pas décevoir. Et à la fin du mois, c'est toi qui dois emprunter.</p></div>
+      <div class="pc rv"><h3>Décembre arrive, et la pression avec.</h3><p>Les habits des enfants, les cadeaux, la fête, les visites. Tu veux bien faire, comme tout le monde. Puis tu paies le prix pendant tout le mois de janvier.</p></div>
+      <div class="pc rv"><h3>À la maison, l'argent devient un sujet de dispute.</h3><p>Un reproche, un silence, une dépense cachée. Ce n'est pas un manque d'amour. C'est l'absence d'un plan clair que vous partagez tous les deux.</p></div>
+      <div class="pc rv"><h3>Le soir, ce n'est pas seulement l'argent qui pèse.</h3><p>Cette personne qui t'a blessé. Cet argent prêté qu'on ne t'a jamais rendu. Cette erreur que tu ne te pardonnes pas. Tant que ton cœur reste encombré, rien n'avance vraiment.</p></div>
+      <div class="pc rv"><h3>Tu pries, tu donnes… et tu tournes en rond.</h3><p>Tu fais ta part, avec sincérité. Mais personne ne t'a jamais montré comment gérer avec sagesse ce que Dieu te confie.</p></div>
     </div>
-    <div class="cta-row rv"><a class="cta buy" href="#">Oui, je veux finir l'année en paix&nbsp;! <small>7 000 FCFA · Accès immédiat</small></a></div>
+
+    <div class="why rv">
+      <h2>Pourquoi tu dois <span class="or">agir maintenant</span></h2>
+      <ul>
+        <li><b>Après les fêtes, il sera trop tard.</b>L'argent des fêtes se dépense en décembre. C'est maintenant qu'on prépare son plan, pas le 2 janvier.</li>
+        <li><b>Le problème, ce n'est pas ton salaire.</b>C'est l'absence de méthode. Et une méthode, ça s'apprend, même avec un petit revenu ou un revenu irrégulier.</li>
+        <li><b>Ton cœur et ton argent sont liés.</b>Avec des rancunes et des regrets, on décide mal, on dépense pour compenser. Ce pack travaille les deux en même temps.</li>
+        <li><b>Ça coûte moins qu'une semaine de petites fuites.</b>7 000 FCFA, c'est souvent ce qui part sans que tu le voies. Cette fois, ils servent à changer ta façon de gérer.</li>
+      </ul>
+      <p class="why-end">Si rien ne change aujourd'hui, ton mois de janvier ressemblera exactement à celui de l'année dernière.</p>
+    </div>
+    <div class="cta-row rv"><a class="cta buy" href="#">Oui, je veux finir l'année en paix ! <small>7 000 FCFA · Accès immédiat</small></a></div>
   </div>
 </section>
 
@@ -428,14 +458,15 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
         <div>
           <span class="tag">Ressource 1 · Comprendre</span>
           <h3>Les secrets d'une vie financière équilibrée, paisible et prospère</h3>
-          <div class="meta">Livre PDF · 9 chapitres, chacun avec un exercice pratique</div>
-          <ul>
-            <li>Le budget des 5 enveloppes : besoins, épargne, dettes, dons, plaisirs</li>
-            <li>Repérer les « petites fuites » et tenir ton journal d'argent</li>
-            <li>Sortir des dettes et ne plus y retomber</li>
-            <li>Gérer l'argent en couple et en famille</li>
+          <div class="meta">Livre PDF</div>
+          <div class="solves">Ce que ça règle pour toi :</div>
+          <ul class="pb">
+            <li><b>Tu ne sais pas où passe ton argent ?</b>Tu sais enfin où part chaque franc, et tu reprends la main.</li>
+            <li><b>Le 15 du mois, il ne reste plus rien ?</b>Ton salaire tient jusqu'à la fin du mois, même s'il est petit ou irrégulier.</li>
+            <li><b>Tu empruntes pour tenir et les dettes s'accumulent ?</b>Tu en sors pas à pas, et tu n'y retombes plus.</li>
+            <li><b>L'argent crée des disputes à la maison ?</b>Vous décidez ensemble, sans reproches ni dépenses cachées.</li>
+            <li><b>Tu n'arrives jamais à mettre de côté ?</b>Tu commences enfin à épargner, même un peu.</li>
           </ul>
-          <button class="read-link" data-read="1">📖 Lire les premières pages</button>
         </div>
         <div class="art"><div class="cover" data-cover="1"></div></div>
       </div>
@@ -444,14 +475,14 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
         <div>
           <span class="tag">Ressource 2 · Préparer les fêtes</span>
           <h3>Fêter avec sagesse : allier finances et foi pour finir l'année en paix</h3>
-          <div class="meta">Livre PDF · 5 chapitres</div>
-          <ul>
-            <li>Ton plan financier prophétique des fêtes, poste par poste</li>
-            <li>Le tableau du discernement contre la comparaison et le gaspillage</li>
-            <li>Les 6 erreurs financières à éviter pendant les fêtes</li>
-            <li>Redémarrer après les fêtes, sans janvier interminable</li>
+          <div class="meta">Livre PDF</div>
+          <div class="solves">Ce que ça règle pour toi :</div>
+          <ul class="pb">
+            <li><b>Chaque mois de décembre vide tes poches ?</b>Tu fêtes, tu donnes, tu honores ta famille, sans t'endetter.</li>
+            <li><b>Tu te sens obligé de « faire comme les autres » ?</b>Tu dis non à la pression et à la comparaison, sans culpabiliser.</li>
+            <li><b>Janvier dure 45 jours ?</b>Tu commences la nouvelle année avec de quoi vivre.</li>
+            <li><b>Les fêtes ressemblent à une course aux dépenses ?</b>Elles retrouvent leur vrai sens et deviennent un moment de paix.</li>
           </ul>
-          <button class="read-link" data-read="2">📖 Lire les premières pages</button>
         </div>
         <div class="art"><div class="cover" data-cover="2"></div></div>
       </div>
@@ -460,11 +491,12 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
         <div>
           <span class="tag">Ressource 3 · Suivre</span>
           <h3>Le tableur « Suivi des dépenses »</h3>
-          <div class="meta">Excel · 20 semaines · s'ouvre aussi sur téléphone</div>
-          <ul>
-            <li>Revenus, dépenses fixes, variables et accessoires, jour par jour</li>
-            <li>Dîme, offrandes et dons ont leur propre ligne</li>
-            <li>Tu écris le montant, les totaux se calculent seuls</li>
+          <div class="meta">Fichier Excel, s'ouvre aussi sur téléphone</div>
+          <div class="solves">Ce que ça règle pour toi :</div>
+          <ul class="pb">
+            <li><b>Les petites dépenses vident ton porte-monnaie sans que tu le voies ?</b>Tu les repères dès la première semaine.</li>
+            <li><b>Tu n'aimes pas les calculs, ou tu n'as pas le temps ?</b>Tu écris le montant, les totaux se font tout seuls. 5 minutes le soir suffisent.</li>
+            <li><b>Tes revenus changent d'une semaine à l'autre ?</b>Tu vois clairement ce qui entre et ce qui sort, semaine après semaine.</li>
           </ul>
         </div>
         <div class="art shot"><img src="https://pub-63f0f6ee88094761b300acad3d8e6d9d.r2.dev/Pack%20Finance/Suite/apercu-tableur.webp" data-local="images/apercu-tableur.webp" onerror="this.onerror=null;this.src=this.dataset.local" alt="Aperçu du tableur Suivi des dépenses : revenus et dépenses jour par jour, onglets Semaine 1 à Semaine 20" width="1200" height="523" loading="lazy"></div>
@@ -474,36 +506,19 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
         <div>
           <span class="tag">Ressource 4 · Se libérer</span>
           <h3>Le cahier « Cœur à Cœur : un rendez-vous sincère avec soi-même »</h3>
-          <div class="meta">Cahier à remplir · 10 étapes</div>
-          <ul>
-            <li>Faire le point, accueillir ses émotions, se pardonner, pardonner aux autres</li>
-            <li>Renouer avec Dieu et faire la paix avec tes finances</li>
-            <li>Lettres guidées, inventaire du pardon, rituels de lâcher-prise</li>
-            <li>Le suivi de ta paix intérieure sur 4 semaines</li>
+          <div class="meta">Cahier à remplir</div>
+          <div class="solves">Ce que ça règle pour toi :</div>
+          <ul class="pb">
+            <li><b>Des blessures et des rancunes te pèsent encore ?</b>Tu déposes enfin ce que tu portes depuis trop longtemps.</li>
+            <li><b>Tu t'en veux pour tes erreurs, y compris d'argent ?</b>Tu apprends à te pardonner, et tu avances.</li>
+            <li><b>Tu te sens loin de Dieu, tu tournes en rond ?</b>Tu retrouves la paix intérieure et le lien avec Lui.</li>
+            <li><b>Tu décides souvent sous le coup des émotions ?</b>Avec un cœur apaisé, tu fais de meilleurs choix, pour ton argent aussi.</li>
           </ul>
         </div>
         <div class="art"><div class="cover" data-cover="cahier"></div></div>
       </div>
     </div>
     <div class="cta-row rv"><a class="cta buy" href="#">Je veux les 4 ressources&nbsp;! <small>7 000 FCFA · Téléchargement immédiat</small></a></div>
-  </div>
-</section>
-
-<!-- 4b. EXTRAITS GRATUITS -->
-<section class="ext" id="extraits">
-  <div class="wrap">
-    <h2 class="rv">Lis un extrait <span class="or">avant de décider</span></h2>
-    <p class="sub rv">Le sommaire, l'introduction et le début du chapitre 1 de chaque livre. Gratuit, sans inscription : tu sais exactement ce que tu achètes.</p>
-    <div class="ext-grid">
-      <button class="ext-card rv" data-read="1">
-        <div class="cover" data-cover="1"></div>
-        <div><div class="k">Livre 1 · <span data-np="1"></span> pages offertes</div><h3>Les secrets d'une vie financière équilibrée, paisible et prospère</h3><p>Sommaire, introduction et début du chapitre 1 avec son exercice.</p><span class="go">📖 Lire l'extrait</span></div>
-      </button>
-      <button class="ext-card rv" data-read="2">
-        <div class="cover" data-cover="2"></div>
-        <div><div class="k">Livre 2 · <span data-np="2"></span> pages offertes</div><h3>Fêter avec sagesse : allier finances et foi pour finir l'année en paix</h3><p>Table des matières, introduction et début du chapitre 1.</p><span class="go">📖 Lire l'extrait</span></div>
-      </button>
-    </div>
   </div>
 </section>
 
@@ -675,7 +690,7 @@ document.querySelectorAll('[data-cover]').forEach(function(el){
   var sec=window.COVER_SECOURS&&window.COVER_SECOURS[n];
   if(url){var img=new Image();img.alt='Couverture « '+TITRES[n]+' »';
     if(/^https?:/.test(url)&&n!=='cahier')el.classList.add('photo');
-    img.onerror=function(){if(sec&&img.getAttribute('src')!==sec){el.classList.remove('photo');img.src=sec}else{img.remove();vide()}};
+    img.onerror=function(){if(sec&&img.getAttribute('src')!==sec){if(!/-photo\./.test(sec))el.classList.remove('photo');img.src=sec}else{img.remove();vide()}};
     img.src=url;el.appendChild(img);} else vide();
 });
 
