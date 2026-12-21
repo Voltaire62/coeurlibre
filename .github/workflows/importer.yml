@@ -1,0 +1,28 @@
+name: Importer la page depuis Netlify (une fois)
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/importer.yml"]
+permissions:
+  contents: write
+jobs:
+  importer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copier la page telle quelle
+        run: |
+          curl -fsSL "https://on-continue.netlify.app/" -o index.html
+          # retire uniquement le script de barre Netlify ajouté à l'affichage
+          sed -i '/\/\.netlify\/scripts\/hud/d' index.html
+          grep -q "Pack Cœur libre" index.html
+          echo "coeurlibre.bigevolution.shop" > CNAME
+          touch .nojekyll
+          wc -c index.html
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html CNAME .nojekyll
+          git diff --cached --quiet || git commit -m "Copie de la page Pack Cœur libre depuis on-continue.netlify.app"
+          git push
