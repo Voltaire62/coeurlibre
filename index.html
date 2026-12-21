@@ -29,7 +29,7 @@
   // 2. L'identifiant de ton pixel Meta (laisse vide pour désactiver)
   window.META_PIXEL_ID = "";
   // 3. Fin de l'offre au prix de 7 000 FCFA (heure de Cotonou / Lagos)
-  window.OFFER_END = "2026-12-24T23:59:00+01:00";
+  window.OFFER_END = "2027-01-01T23:59:00+01:00";
   // 4. Prix (pour le pixel)
   window.PRICE = 7000;
   // 5. Couvertures des 2 livres : chemin ou lien de l'image (format portrait 2:3, ex. 800x1200)
@@ -372,7 +372,7 @@ footer{background:#16191d;color:#6c737d;text-align:center;font-size:12.5px;paddi
 </head>
 <body>
 
-<div class="topbar">🎄 <b>OFFRE DES FÊTES</b> · Prix de lancement à 7&nbsp;000&nbsp;FCFA jusqu'au <span class="end-date">24 décembre</span></div>
+<div class="topbar">🎄 <b>OFFRE DES FÊTES</b> · Prix de lancement à 7&nbsp;000&nbsp;FCFA jusqu'au <span class="end-date">1er janvier</span></div>
 
 <!-- 1. HERO -->
 <header class="hero">
@@ -742,7 +742,7 @@ document.querySelectorAll('[data-v]').forEach(function(el){var v=window.VALEURS[
 // Compte à rebours + date de fin
 (function(){
   var end=new Date(window.OFFER_END),mois=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
-  document.querySelectorAll('.end-date').forEach(function(e){e.textContent=end.getDate()+' '+mois[end.getMonth()]});
+  document.querySelectorAll('.end-date').forEach(function(e){e.textContent=(end.getDate()===1?'1er':end.getDate())+' '+mois[end.getMonth()]});
   function p(n){return String(n).padStart(2,'0')}
   function tick(){var r=Math.max(0,end.getTime()-Date.now()),v=[Math.floor(r/864e5),Math.floor(r/36e5)%24,Math.floor(r/6e4)%60,Math.floor(r/1e3)%60];
     document.querySelectorAll('[data-cd]').forEach(function(c){c.querySelectorAll('b').forEach(function(b,i){b.textContent=p(v[i])})});}
